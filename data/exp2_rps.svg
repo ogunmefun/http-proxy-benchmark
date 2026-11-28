@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+<rect width="900" height="500" fill="white"/>
+<text x="450" y="28" text-anchor="middle" font-family="sans-serif" font-size="19">Single vs multithreaded proxy (origin misses)</text>
+<text x="20" y="55" font-family="sans-serif">Successful requests / second</text>
+<path d="M 90 390 H 850" stroke="#ddd"/><text x="80" y="395" text-anchor="end" font-family="sans-serif">0</text>
+<path d="M 90 330 H 850" stroke="#ddd"/><text x="80" y="335" text-anchor="end" font-family="sans-serif">156</text>
+<path d="M 90 270 H 850" stroke="#ddd"/><text x="80" y="275" text-anchor="end" font-family="sans-serif">312</text>
+<path d="M 90 210 H 850" stroke="#ddd"/><text x="80" y="215" text-anchor="end" font-family="sans-serif">468</text>
+<path d="M 90 150 H 850" stroke="#ddd"/><text x="80" y="155" text-anchor="end" font-family="sans-serif">623</text>
+<path d="M 90 90 H 850" stroke="#ddd"/><text x="80" y="95" text-anchor="end" font-family="sans-serif">779</text>
+<text x="110.0" y="415" text-anchor="middle" font-family="sans-serif" font-size="12">1</text>
+<text x="287.5" y="415" text-anchor="middle" font-family="sans-serif" font-size="12">10</text>
+<text x="465.0" y="415" text-anchor="middle" font-family="sans-serif" font-size="12">25</text>
+<text x="642.5" y="415" text-anchor="middle" font-family="sans-serif" font-size="12">50</text>
+<text x="820.0" y="415" text-anchor="middle" font-family="sans-serif" font-size="12">100</text>
+<polyline points="110.0,375.80148783433964 287.5,199.84963717232822 465.0,129.1304347826087 642.5,133.35542636225438 820.0,144.67948303454767" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="110.0" cy="375.80148783433964" r="4" fill="#2563eb"/>
+<circle cx="287.5" cy="199.84963717232822" r="4" fill="#2563eb"/>
+<circle cx="465.0" cy="129.1304347826087" r="4" fill="#2563eb"/>
+<circle cx="642.5" cy="133.35542636225438" r="4" fill="#2563eb"/>
+<circle cx="820.0" cy="144.67948303454767" r="4" fill="#2563eb"/>
+<text x="100" y="460" fill="#2563eb" font-family="sans-serif">Multi</text>
+<polyline points="110.0,375.6755209951758 287.5,370.45342767411853 465.0,373.32976876247284 642.5,373.4767040716706 820.0,372.70202651877884" fill="none" stroke="#dc2626" stroke-width="2"/>
+<circle cx="110.0" cy="375.6755209951758" r="4" fill="#dc2626"/>
+<circle cx="287.5" cy="370.45342767411853" r="4" fill="#dc2626"/>
+<circle cx="465.0" cy="373.32976876247284" r="4" fill="#dc2626"/>
+<circle cx="642.5" cy="373.4767040716706" r="4" fill="#dc2626"/>
+<circle cx="820.0" cy="372.70202651877884" r="4" fill="#dc2626"/>
+<text x="300" y="460" fill="#dc2626" font-family="sans-serif">Single</text>
+</svg>

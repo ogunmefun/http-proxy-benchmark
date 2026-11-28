@@ -1,0 +1,8 @@
+Metric,Value,Unit
+original_request_bytes,118,bytes
+modified_request_bytes,164,bytes
+net_request_delta_bytes,46,bytes
+injected_header_bytes,100,bytes
+removed_user_agent_bytes,32,bytes
+request_target_reduction_bytes,22,bytes
+mean_sha256_time,1559.01,nanoseconds

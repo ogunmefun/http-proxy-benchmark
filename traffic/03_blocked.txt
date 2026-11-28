@@ -1,0 +1,39 @@
+COMMAND
+C:\WINDOWS\system32\curl.exe --silent --show-error --verbose --noproxy "" --proxy http://127.0.0.1:63008 http://127.0.0.1:63007/data?keyword=blocked
+
+CURL VERBOSE STDERR
+*   Trying 127.0.0.1:63008...
+* Established connection to 127.0.0.1 (127.0.0.1 port 63008) from 127.0.0.1 port 63013 
+* using HTTP/1.x
+> GET http://127.0.0.1:63007/data?keyword=blocked HTTP/1.1
+
+> Host: 127.0.0.1:63007
+
+> User-Agent: curl/8.22.0
+
+> Accept: */*
+
+> Proxy-Connection: Keep-Alive
+
+> 
+
+* Request completely sent off
+< HTTP/1.1 403 Forbidden
+
+< Server: BaseHTTP/0.6 Python/3.12.14
+
+< Date: Sat, 28 Nov 2026 04:05:58 GMT
+
+< Content-Length: 15
+
+< Connection: close
+
+< X-Proxy-Cache: BLOCKED
+
+< 
+
+{ [15 bytes data]
+* shutting down connection #0
+
+RESPONSE BODY
+Blocked keyword

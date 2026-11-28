@@ -1,0 +1,329 @@
+{
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "network": "IPv4 loopback only",
+    "origin_delay_ms": 10.0,
+    "fresh_ttl_seconds": 20,
+    "stale_until_seconds": 40,
+    "trials": 50,
+    "requests_per_concurrency": 200
+  },
+  "notes": [
+    "Synthetic local origin; measurements are real, not WAN estimates.",
+    "HTTP application transcripts are not Wireshark packet captures.",
+    "Filter test uses exact keyword membership, not substring matching.",
+    "Latency alone cannot isolate queue delay, lock contention, or propagation."
+  ],
+  "cache": {
+    "Direct": {
+      "n": 50,
+      "mean": 23.785242033191025,
+      "median": 29.392900061793625,
+      "p95": 36.202399991452694,
+      "std_dev": 9.823205438160795
+    },
+    "MISS": {
+      "n": 50,
+      "mean": 25.88861201889813,
+      "median": 16.22264995239675,
+      "p95": 46.727299923077226,
+      "std_dev": 12.693340298824719
+    },
+    "FRESH": {
+      "n": 50,
+      "mean": 11.866097999736667,
+      "median": 16.147299902513623,
+      "p95": 21.414800081402063,
+      "std_dev": 8.377242727849856
+    },
+    "STALE": {
+      "n": 50,
+      "mean": 6.009902004152536,
+      "median": 3.115599974989891,
+      "p95": 18.416799837723374,
+      "std_dev": 5.995931156464961
+    }
+  },
+  "concurrency": {
+    "Multi": [
+      {
+        "concurrency": 1,
+        "successful": 200,
+        "failed": 0,
+        "rps": 36.87969800174604,
+        "elapsed_seconds": 5.423037899890915,
+        "latency": {
+          "n": 200,
+          "mean": 27.038692506030202,
+          "median": 16.90240018069744,
+          "p95": 47.917099902406335,
+          "std_dev": 13.85037132709534
+        }
+      },
+      {
+        "concurrency": 10,
+        "successful": 200,
+        "failed": 0,
+        "rps": 493.9030142163366,
+        "elapsed_seconds": 0.4049378000199795,
+        "latency": {
+          "n": 200,
+          "mean": 19.49132750276476,
+          "median": 16.68344996869564,
+          "p95": 35.20689997822046,
+          "std_dev": 6.858966796473293
+        }
+      },
+      {
+        "concurrency": 25,
+        "successful": 200,
+        "failed": 0,
+        "rps": 677.591473727257,
+        "elapsed_seconds": 0.29516310011968017,
+        "latency": {
+          "n": 200,
+          "mean": 34.235765014309436,
+          "median": 35.19260010216385,
+          "p95": 39.34339992702007,
+          "std_dev": 4.497380565409065
+        }
+      },
+      {
+        "concurrency": 50,
+        "successful": 200,
+        "failed": 0,
+        "rps": 666.6173370219971,
+        "elapsed_seconds": 0.30002219998277724,
+        "latency": {
+          "n": 200,
+          "mean": 61.742629513610154,
+          "median": 69.01535007636994,
+          "p95": 74.57310007885098,
+          "std_dev": 15.586108940512963
+        }
+      },
+      {
+        "concurrency": 100,
+        "successful": 200,
+        "failed": 0,
+        "rps": 637.2038474002547,
+        "elapsed_seconds": 0.3138713000807911,
+        "latency": {
+          "n": 200,
+          "mean": 98.22219949797727,
+          "median": 108.37210004683584,
+          "p95": 139.54750006087124,
+          "std_dev": 37.648796227823915
+        }
+      }
+    ],
+    "Single": [
+      {
+        "concurrency": 1,
+        "successful": 200,
+        "failed": 0,
+        "rps": 37.20688855047351,
+        "elapsed_seconds": 5.375348699977621,
+        "latency": {
+          "n": 200,
+          "mean": 26.799514493905008,
+          "median": 29.18029995635152,
+          "p95": 48.12399996444583,
+          "std_dev": 12.7672242618699
+        }
+      },
+      {
+        "concurrency": 10,
+        "successful": 200,
+        "failed": 0,
+        "rps": 50.77093120300665,
+        "elapsed_seconds": 3.9392620001453906,
+        "latency": {
+          "n": 200,
+          "mean": 190.81331251305528,
+          "median": 187.10255005862564,
+          "p95": 254.44109993986785,
+          "std_dev": 45.35285180175671
+        }
+      },
+      {
+        "concurrency": 25,
+        "successful": 200,
+        "failed": 0,
+        "rps": 43.29982511450566,
+        "elapsed_seconds": 4.6189562999643385,
+        "latency": {
+          "n": 200,
+          "mean": 531.0416665056255,
+          "median": 549.2490500910208,
+          "p95": 647.0097999554127,
+          "std_dev": 114.01122693757068
+        }
+      },
+      {
+        "concurrency": 50,
+        "successful": 200,
+        "failed": 0,
+        "rps": 42.918170349148454,
+        "elapsed_seconds": 4.6600309000350535,
+        "latency": {
+          "n": 200,
+          "mean": 1006.0118365066592,
+          "median": 1161.2247499870136,
+          "p95": 1222.332099918276,
+          "std_dev": 326.5779864936354
+        }
+      },
+      {
+        "concurrency": 100,
+        "successful": 200,
+        "failed": 0,
+        "rps": 44.93034415060336,
+        "elapsed_seconds": 4.451334699988365,
+        "latency": {
+          "n": 200,
+          "mean": 1634.3152020010166,
+          "median": 2134.8321500699967,
+          "p95": 2321.300499839708,
+          "std_dev": 737.1693683719853
+        }
+      }
+    ]
+  },
+  "headers": {
+    "original_request_bytes": 118,
+    "modified_request_bytes": 164,
+    "net_request_delta_bytes": 46,
+    "injected_header_bytes": 100,
+    "removed_user_agent_bytes": 32,
+    "request_target_reduction_bytes": 22,
+    "hash_ns": {
+      "n": 20,
+      "mean": 1559.01,
+      "median": 1388.4,
+      "p95": 2359.5,
+      "std_dev": 468.46505110334874
+    },
+    "injection_over_payload_percent": {
+      "1024": 9.765625,
+      "102400": 0.09765625
+    }
+  },
+  "filters": [
+    {
+      "rules": 10,
+      "method": "list",
+      "lookup_ns": {
+        "n": 100,
+        "mean": 981,
+        "median": 200.0,
+        "p95": 1200,
+        "std_dev": 3695.908056707629
+      },
+      "http_latency_ms": {
+        "n": 50,
+        "mean": 3.284093984402716,
+        "median": 0.788399949669838,
+        "p95": 15.63100004568696,
+        "std_dev": 7.059760540519412
+      }
+    },
+    {
+      "rules": 10,
+      "method": "set",
+      "lookup_ns": {
+        "n": 100,
+        "mean": 169,
+        "median": 200.0,
+        "p95": 200,
+        "std_dev": 126.8857754044952
+      },
+      "http_latency_ms": {
+        "n": 50,
+        "mean": 10.049819992855191,
+        "median": 12.979649938642979,
+        "p95": 16.46960014477372,
+        "std_dev": 6.821584120215746
+      }
+    },
+    {
+      "rules": 1000,
+      "method": "list",
+      "lookup_ns": {
+        "n": 100,
+        "mean": 14310,
+        "median": 14900.0,
+        "p95": 18400,
+        "std_dev": 4790.44714388791
+      },
+      "http_latency_ms": {
+        "n": 50,
+        "mean": 11.146511994302273,
+        "median": 14.113199897110462,
+        "p95": 16.526699997484684,
+        "std_dev": 6.182046748496725
+      }
+    },
+    {
+      "rules": 1000,
+      "method": "set",
+      "lookup_ns": {
+        "n": 100,
+        "mean": 285,
+        "median": 300.0,
+        "p95": 400,
+        "std_dev": 203.19418984773847
+      },
+      "http_latency_ms": {
+        "n": 50,
+        "mean": 10.143654020503163,
+        "median": 13.364150072447956,
+        "p95": 16.521899960935116,
+        "std_dev": 6.394002241643643
+      }
+    },
+    {
+      "rules": 100000,
+      "method": "list",
+      "lookup_ns": {
+        "n": 100,
+        "mean": 982068,
+        "median": 934300.0,
+        "p95": 1309200,
+        "std_dev": 136292.4254251968
+      },
+      "http_latency_ms": {
+        "n": 50,
+        "mean": 10.111770005896688,
+        "median": 8.102750056423247,
+        "p95": 26.296399999409914,
+        "std_dev": 7.9082596136886405
+      }
+    },
+    {
+      "rules": 100000,
+      "method": "set",
+      "lookup_ns": {
+        "n": 100,
+        "mean": 177,
+        "median": 200.0,
+        "p95": 200,
+        "std_dev": 178.57743135653786
+      },
+      "http_latency_ms": {
+        "n": 50,
+        "mean": 11.11455399543047,
+        "median": 15.574199962429702,
+        "p95": 16.480499878525734,
+        "std_dev": 6.485898922941769
+      }
+    }
+  ],
+  "validation": {
+    "cache_tiers_verified": true,
+    "header_mutation_verified": true,
+    "forbidden_verified": true,
+    "unexpected_network_errors": 0
+  }
+}

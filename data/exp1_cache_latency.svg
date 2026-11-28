@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+<rect width="900" height="500" fill="white"/>
+<text x="450" y="28" text-anchor="middle" font-family="sans-serif" font-size="19">Cache response latency</text>
+<text x="20" y="55" font-family="sans-serif">Latency (ms)</text>
+<path d="M 90 390 H 850" stroke="#ddd"/><text x="80" y="395" text-anchor="end" font-family="sans-serif">0</text>
+<path d="M 90 330 H 850" stroke="#ddd"/><text x="80" y="335" text-anchor="end" font-family="sans-serif">10.7</text>
+<path d="M 90 270 H 850" stroke="#ddd"/><text x="80" y="275" text-anchor="end" font-family="sans-serif">21.5</text>
+<path d="M 90 210 H 850" stroke="#ddd"/><text x="80" y="215" text-anchor="end" font-family="sans-serif">32.2</text>
+<path d="M 90 150 H 850" stroke="#ddd"/><text x="80" y="155" text-anchor="end" font-family="sans-serif">43</text>
+<path d="M 90 90 H 850" stroke="#ddd"/><text x="80" y="95" text-anchor="end" font-family="sans-serif">53.7</text>
+<text x="110.0" y="415" text-anchor="middle" font-family="sans-serif" font-size="12">Direct</text>
+<text x="346.66666666666663" y="415" text-anchor="middle" font-family="sans-serif" font-size="12">MISS</text>
+<text x="583.3333333333333" y="415" text-anchor="middle" font-family="sans-serif" font-size="12">FRESH</text>
+<text x="820.0" y="415" text-anchor="middle" font-family="sans-serif" font-size="12">STALE</text>
+<polyline points="110.0,257.2115496079718 346.66666666666663,245.468837862033 583.3333333333333,323.7538477268299 820.0,356.44786826109527" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="110.0" cy="257.2115496079718" r="4" fill="#2563eb"/>
+<circle cx="346.66666666666663" cy="245.468837862033" r="4" fill="#2563eb"/>
+<circle cx="583.3333333333333" cy="323.7538477268299" r="4" fill="#2563eb"/>
+<circle cx="820.0" cy="356.44786826109527" r="4" fill="#2563eb"/>
+<text x="100" y="460" fill="#2563eb" font-family="sans-serif">Mean</text>
+<polyline points="110.0,187.8889351376326 346.66666666666663,129.1304347826087 583.3333333333333,270.4452729849746 820.0,287.1825341016574" fill="none" stroke="#dc2626" stroke-width="2"/>
+<circle cx="110.0" cy="187.8889351376326" r="4" fill="#dc2626"/>
+<circle cx="346.66666666666663" cy="129.1304347826087" r="4" fill="#dc2626"/>
+<circle cx="583.3333333333333" cy="270.4452729849746" r="4" fill="#dc2626"/>
+<circle cx="820.0" cy="287.1825341016574" r="4" fill="#dc2626"/>
+<text x="300" y="460" fill="#dc2626" font-family="sans-serif">p95</text>
+</svg>

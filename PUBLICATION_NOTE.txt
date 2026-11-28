@@ -1,0 +1,1 @@
+Experimental X-Proxy-Auth values have been redacted from public traffic transcripts. Original local transcripts were used for the successful digest verification. Header names, status codes, and verification results remain available. No actual packet capture is included.

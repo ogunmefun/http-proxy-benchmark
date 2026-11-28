@@ -1,0 +1,26 @@
+Application-layer request serialization (not a packet capture)
+
+CLIENT
+GET http://127.0.0.1:53483/echo HTTP/1.1
+Host: 127.0.0.1:53483
+User-Agent: LocalBenchmark/1.0
+Connection: close
+
+
+PROXY -> ORIGIN (fixed timestamp example)
+GET /echo HTTP/1.1
+Host: 127.0.0.1:53483
+X-Proxy-Auth: [REDACTED EXPERIMENTAL VALUE]
+Connection: close
+
+
+LIVE ORIGIN ECHO: {
+  "Accept-Encoding": "identity",
+  "Connection": "close",
+  "Host": "127.0.0.1:53483",
+  "X-Proxy-Auth": "[REDACTED EXPERIMENTAL VALUE]"
+}
+LIVE BLOCKED REQUEST: GET http://127.0.0.1:53483/data?keyword=blocked
+HTTP status: 403
+
+PUBLIC COPY: experimental X-Proxy-Auth values redacted; local originals retained.
