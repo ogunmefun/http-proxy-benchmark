@@ -1,43 +1,21 @@
-COSC 410 DELIVERABLE VERIFICATION
+COSC 410 FINAL DELIVERABLES CHECKLIST
 
-Overall status: PACKAGE PREPARED, BUT THE FULL RUBRIC IS NOT YET COMPLETE.
-The outstanding item is a genuine annotated Wireshark packet capture.
+[x] Automated benchmarking (25 points): benchmark_proxy.py runs all four
+    experiments; data/ has 2,500 CSV measurements and the original JSON metrics.
+[x] Plots and data visualizations (25 points): plots/ has labeled cache
+    distributions, throughput/latency curves, and filter-scaling charts.
+[x] Analytical report (35 points): six pages, first person, Times New Roman;
+    includes delay formulas, measured comparisons, limitations and recommendations.
+[x] Traffic traces and verification (15 points): preserved raw pcapng, annotated
+    evidence PDF, five actual Wireshark screenshots, curl transcripts, header
+    stripping/injection checks, SHA-256 validation, and HTTP 403/body evidence.
+[x] Correct original proxy request: frame 590, not direct-origin frame 147.
+[x] Separate performance (Python 3.12.14) and capture (3.14.10) environments.
+[x] Accurate filenames, refreshed README/publication notes, and evidence checker.
 
-1. Automated Benchmarking Scripts (25-point category): PRESENT
-   benchmark_proxy.py runs all four experiments with local servers.
-   data/measurements.csv: 2,500 HTTP records.
-   data/summary.json: all four experiment summaries, including hash timing.
-   Exp 1: 50 observations in each of Direct, MISS, FRESH, STALE.
-   Exp 2: 200 requests per proxy design and each C=1,10,25,50,100.
-   Exp 3: serialized byte accounting and 20 hash batches of 1,000 operations.
-   Exp 4: list and set comparisons at 10,1,000,100,000 exact-match rules.
-   Raw HTTP timings are in CSV; hash and isolated lookup statistics are in JSON.
-   Original per-operation hash/lookup samples were not saved by the benchmark.
-
-2. Empirical Plots and Data Visualizations (25-point category): PRESENT
-   plots/exp1_cache_boxplot.png and .svg: latency distributions, labeled axes.
-   plots/exp2_concurrency.png and .svg: throughput and mean latency curves.
-   plots/exp4_filter_lookup.png and .svg: lookup latency against rule count.
-   plots/exp3_header_bytes.csv: request-byte comparison and mean hash timing.
-   The report includes the charts and comparison tables.
-
-3. Analytical Engineering Report (35-point category): PRESENT
-   cosc 410 final project report.pdf: six rendered pages.
-   First-person narrative; Times New Roman embedded; 12-point body text.
-   Covers methodology, network delay relationships, measured results,
-   saturation, byte overhead, traffic annotations, limitations, and recommendations.
-
-4. Traffic Traces and Verification (15-point category): PARTIAL
-   PRESENT: actual curl command/output for direct origin, proxied origin echo,
-   and HTTP 403 interception (traffic/01_direct_echo.txt through 03_blocked.txt).
-   PRESENT: traffic/verification.json checks User-Agent stripping, injected
-   SHA-256 digest, and HTTP 403 status/body; annotations are on report page 4.
-   MISSING: actual .pcap/.pcapng capture with annotated Wireshark packet traces.
-   Windows PktMon returned "Access is denied" and Wireshark was not available.
-   Curl output and data/traffic.txt must not be mislabeled as packet captures.
-   The specification's report section allows curl evidence, but its rubric
-   explicitly mentions annotated Wireshark traces. The stricter item remains open.
-
-Verification does not guarantee a grade. The report identifies methodological
-limits, including one local run, exact-token filter semantics, serialized rather
-than captured byte counts, and no direct decomposition of queue/lock delays.
+The rubric categories have accompanying evidence; this checklist does not
+predict a grade. See the report for method limitations, including exact-match
+filter semantics, synthetic loopback delay, and single-run measurements.
+See VERIFICATION.txt for the final package audit and manifest.sha256 for hashes.
+The final ZIP and package verification are handled by the project owner,
+not assigned to the partner.

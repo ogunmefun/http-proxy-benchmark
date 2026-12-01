@@ -1,1 +1,15 @@
-Experimental X-Proxy-Auth values have been redacted from public traffic transcripts. Original local transcripts were used for the successful digest verification. Header names, status codes, and verification results remain available. No actual packet capture is included.
+PUBLICATION AND PROVENANCE
+
+The saved text copies in data/traffic.txt and traffic/02_proxy_echo.txt retain
+their previously disclosed redactions of experimental X-Proxy-Auth values.
+The stored byte counts describe the original serialization, not redacted text.
+The raw proxy_capture.pcapng and five partner-provided Wireshark screenshots
+are preserved byte-for-byte. Their digest is computed from a timestamp and
+request path; the program uses no secret key for this experimental header.
+The checker validates that captured digest without displaying it.
+
+Performance run: Python 3.12.14. Separate capture: Python 3.14.10 server header.
+All reported performance measurements remain the original 2,500-row dataset.
+The corrected evidence PDF supersedes the overlapping schematic. Redundant
+root-level screenshot composites were omitted; the five actual frame views
+remain in traffic/wireshark/. Prior versions remain in Git history.

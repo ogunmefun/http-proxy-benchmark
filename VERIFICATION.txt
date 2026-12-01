@@ -1,0 +1,24 @@
+FINAL PACKAGE AUDIT — DECEMBER 1, 2026
+
+PASS: Live benchmark --self-test: cache miss/fresh/stale/expiry, asynchronous
+refresh, injected digest, keyword filtering, local restriction, concurrency,
+and statistics. Local loopback access was enabled for this test.
+PASS: benchmark_proxy.py is unchanged from the measured implementation.
+PASS: Original measurements.csv and summary.json preserved byte-for-byte.
+PASS: 2,500 measurement rows; all stored HTTP statistics recalculated; cache
+labels, throughput calculations, filter status mix, and zero recorded errors.
+PASS: Saved curl verification contains all six successful functional checks.
+PASS: pcapng block structure; 2,100 complete frames; referenced IPv4/TCP flows;
+frame 590 original request; frame 595 User-Agent removal and recomputed SHA-256;
+frames 2031/2033/2035 blocked request, matching 403 response and exact body.
+PASS: Five actual Wireshark screenshots preserved byte-for-byte and reviewed.
+PASS: Report has six pages; body is 12-point embedded Times New Roman.
+PASS: All six report pages and the one-page evidence appendix rendered and
+visually inspected. No clipped response-body annotation or overlapping boxes.
+PASS: All Python scripts parse; required files present; complete SHA-256 manifest.
+PASS: Final local ZIP CRC check and byte-for-byte comparison of every entry.
+
+The standard-library checker reproduces data, capture, file-presence and
+manifest checks. PDF page count/font embedding and visual layout were checked
+separately during packaging. This audit verifies the submitted artifacts and
+does not imply additional performance repetitions or guarantee a rubric score.
